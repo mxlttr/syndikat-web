@@ -3,6 +3,7 @@
   import imageNotFound from "../assets/images/posts/image-not-found.jpg";
   import { shopLogoUrl } from "../data/shop-logo-urls";
   import tippy from "tippy.js";
+  import "tippy.js/dist/tippy.css";
   export let shops;
   function tooltip(node, params) {
     let tip = tippy(node, params);
