@@ -1,22 +1,22 @@
 ---
-title: "Unterwegs mit dem Syndikat: Unser Turnierjahr 2026"
+title: "Disc Golf Syndikat Köln: Turniersaison 2026"
 image: /src/assets/images/posts/syndikat-sharing-image.jpg
 tags: turniere
-description: "Ein Rückblick auf Turniere, gemeinsame Runden und Ergebnisse des Disc Golf Syndikats Köln im Jahr 2026."
-excerpt: "Von Lünen über Bonn bis Rüsselsheim: 2026 waren Spieler*innen des Syndikats auf verschiedenen Kursen unterwegs. Wir schauen auf knappe Entscheidungen, gemeinsame Doubles und unser Herbstfest an der Scheibenstraße zurück."
+description: "Disc-Golf-Turniere 2026: Ergebnisse und Geschichten des Syndikats Köln aus Lünen, Bonn und Rüsselsheim sowie unser Herbstfest."
+excerpt: "Siege, Doubles und D-Rating: Unser Rückblick auf Disc-Golf-Turniere 2026 in Lünen, Bonn und Rüsselsheim und das Herbstfest in Köln."
 ---
 
 Von Lünen über Bonn bis Rüsselsheim: 2026 waren Spieler*innen des Disc Golf Syndikats Köln bei Turnieren in verschiedenen Städten unterwegs. Dabei gab es knappe Entscheidungen, gemeinsame Erfolge im Team und einige Runden, auf die wir gern zurückblicken.
 
 Auch zu Hause an der Scheibenstraße in Köln-Weidenpesch wurde gespielt: Unsere wöchentliche Liga und das Herbstfest gehören ebenso zu unserem Vereinsjahr. Hier erzählen wir von einer Auswahl der Stationen aus der Saison.
 
-## Ein knapper Sieg im Seepark
+## Seepark Open in Lünen: Ein knapper Sieg
 
 Am 22. März ging es zu den **2. Seepark Open** nach Lünen. In der Damen-Division spielte Sarah Ziegler zwei Runden mit jeweils 63 Würfen. Mit insgesamt 126 Würfen und zwölf über Par gewann sie die Wertung – einen Wurf vor Julia Krippendorf. Kerstin Esterle verbesserte sich in ihrer zweiten Runde von 70 auf 66 Würfe und belegte den vierten Platz.
 
 Auch in der Open-Division war das Syndikat vertreten: Matthias Rittershaus teilte sich mit zwei unter Par den 20. Platz, Erik Steup folgte mit einem unter Par auf Platz 23. Matthias brauchte in Runde zwei vier Würfe weniger als in der ersten. Wie eng es im Feld zuging, lässt sich an der [offiziellen Ergebnisliste der Seepark Open](https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-results) gut ablesen.
 
-## Viele Kölner Scheiben in Bonn
+## Bonnsai Open: Viele Kölner Scheiben in Bonn
 
 Bei den **3. Bonnsai Open** am 19. April war der Weg für uns nicht weit. In Bonn gingen Syndikatsspieler*innen in mehreren Divisionen an den Start.
 
@@ -24,7 +24,7 @@ Max Greive kam in der Open-Division mit vier unter Par auf Platz sieben. Erik St
 
 In der Damen-Division wurde Sarah mit drei Würfen Rückstand auf Simone Bentlage Zweite; Kerstin erreichte Platz vier. In der Master-60-Division verbesserte sich Guido Albrecht in Runde zwei um fünf Würfe und belegte den fünften Platz. Die vollständigen [Bonnsai-Ergebnisse](https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-results) zeigen, wie unterschiedlich die beiden Runden für die Teilnehmenden verliefen.
 
-## Zusammen aufs Podium in Lünen
+## Lakers-Jubiläum: Zusammen aufs Podium in Lünen
 
 Ende September zog es uns wieder in den Seepark. Die Disc Golf Lakers Lünen feierten ihr 15-jähriges Bestehen mit einem dreitägigen Turnierwochenende. Zum Auftakt am 25. September stand ein Best-Shot-Doubles auf dem Programm.
 
@@ -40,11 +40,13 @@ In der zweiten Runde machte kräftiger Regen die Sache noch etwas anspruchsvolle
 
 Die Weekly brachte über den Sommer an 29 Dienstagen insgesamt 42 verschiedene Spieler*innen zusammen. Das Herbstfest war ein schöner Anlass, auf diese gemeinsamen Abende zu schauen – auch wenn die Turniersaison danach weiterging.
 
+## Turniertag in Hemer
+
 Mitte November führte die Saison auch nach Hemer. Ein Syndikatsspieler rückte kurzfristig ins Starterfeld nach. Raphael Esterle teilte Fotos von den Siegerehrungen; aus dem Verein kamen Glückwünsche an die Platzierten.
 
 ![Spieler*innen mit Urkunden auf drei Podien beim Turnier in Hemer](../../assets/images/posts/hemer-podium-collage.jpg)
 
-## Zum Jahresende nach Rüsselsheim
+## Nikolausturnier in Rüsselsheim
 
 Am 28. November stand das **22. Nikolausturnier** in Rüsselsheim auf dem Programm. In der Damen-Division gewann Sarah mit 142 Würfen und einem Wurf Vorsprung auf Simone Bentlage. Kerstin belegte Platz drei und verbesserte sich dabei von 77 auf 75 Würfe.
 
