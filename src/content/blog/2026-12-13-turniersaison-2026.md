@@ -42,6 +42,8 @@ Die Weekly brachte über den Sommer an 29 Dienstagen insgesamt 42 verschiedene S
 
 Mitte November führte die Saison auch nach Hemer. Ein Syndikatsspieler rückte kurzfristig ins Starterfeld nach; Raphi teilte am Turniertag mehrere Podiumsfotos, und aus dem Verein kamen Glückwünsche an die Platzierten.
 
+![Spieler*innen mit Urkunden auf drei Podien beim Turnier in Hemer](../../assets/images/posts/hemer-podium-collage.jpg)
+
 ## Zum Jahresende nach Rüsselsheim
 
 Am 28. November stand das **22. Nikolausturnier** in Rüsselsheim auf dem Programm. In der Damen-Division gewann Sarah mit 142 Würfen und einem Wurf Vorsprung auf Simone Bentlage. Kerstin belegte Platz drei und verbesserte sich dabei von 77 auf 75 Würfe.
@@ -49,6 +51,18 @@ Am 28. November stand das **22. Nikolausturnier** in Rüsselsheim auf dem Progra
 Philipp Böttcher erreichte in der Open-Division Platz 15, Raphael Esterle Platz 16. Andreas Hahn wurde in der Master-60-Division Fünfter und brauchte in seiner zweiten Runde sieben Würfe weniger als in der ersten. Die einzelnen Runden und Platzierungen stehen in der [offiziellen Ergebnisliste](https://turniere.discgolf.de/index.php?id=2579&p=events&sp=list-results).
 
 ![Drei Spielerinnen mit ihren Discs und einem Pokal beim Nikolausturnier in Rüsselsheim](../../assets/images/posts/2026-nikolausturnier-damensiegerinnen.jpg)
+
+## Die größten Zuwächse im D-Rating
+
+Für jedes aktuelle Syndikatsmitglied mit mindestens zwei erfassten D-Rating-Werten im Jahr 2026 vergleichen wir den ersten und letzten Jahreswert. Die fünf größten Zuwächse (auf eine Nachkommastelle gerundet):
+
+| Platz | Spieler*in | Erster Wert 2026 | Letzter Wert 2026 | Zuwachs |
+| --- | --- | --- | --- | --- |
+| 1 | [Ulrike Bachinger](https://rating.discgolf.de/detail.php?gtn=3323) | 563,0 (15.03.) | 627,3 (18.10.) | +64,3 |
+| 2 | [Andreas Hahn](https://rating.discgolf.de/detail.php?gtn=5035) | 735,4 (22.03.) | 792,1 (29.11.) | +56,7 |
+| 3 | [Dustin Hagemeier](https://rating.discgolf.de/detail.php?gtn=4704) | 871,2 (25.01.) | 914,6 (15.11.) | +43,4 |
+| 4 | [Sarah Ziegler](https://rating.discgolf.de/detail.php?gtn=4670) | 820,9 (25.01.) | 857,7 (29.11.) | +36,8 |
+| 5 | [Guido Albrecht](https://rating.discgolf.de/detail.php?gtn=2662) | 807,1 (25.01.) | 837,8 (18.10.) | +30,7 |
 
 Danke an alle Spieler*innen, die 2026 für das Syndikat unterwegs waren, und an die veranstaltenden Vereine und Helfenden, die diese Turniere möglich gemacht haben. Wir freuen uns auf neue gemeinsame Runden und Begegnungen im kommenden Jahr – auf der Scheibenstraße und unterwegs!
 
