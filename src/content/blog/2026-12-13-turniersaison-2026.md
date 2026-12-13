@@ -12,7 +12,7 @@ Auch zu Hause an der Scheibenstraße in Köln-Weidenpesch wurde gespielt: Unsere
 
 ## Ein knapper Sieg im Seepark
 
-Am 22. März ging es zu den **2. Seepark Open** nach Lünen. In der Damen-Division spielte Sarah Ziegler zwei Runden mit jeweils 63 Würfen. Mit insgesamt 126 Würfen und zwölf über Par – also zwölf Würfen mehr als der Platzvorgabe für die beiden Runden – gewann sie die Wertung – einen Wurf vor Julia Krippendorf. Kerstin Esterle verbesserte sich in ihrer zweiten Runde von 70 auf 66 Würfe und belegte den vierten Platz.
+Am 22. März ging es zu den **2. Seepark Open** nach Lünen. In der Damen-Division spielte Sarah Ziegler zwei Runden mit jeweils 63 Würfen. Mit insgesamt 126 Würfen und zwölf über Par gewann sie die Wertung – einen Wurf vor Julia Krippendorf. Kerstin Esterle verbesserte sich in ihrer zweiten Runde von 70 auf 66 Würfe und belegte den vierten Platz.
 
 Auch in der Open-Division war das Syndikat vertreten: Matthias Rittershaus teilte sich mit zwei unter Par den 20. Platz, Erik Steup folgte mit einem unter Par auf Platz 23. Matthias brauchte in Runde zwei vier Würfe weniger als in der ersten. Wie eng es im Feld zuging, lässt sich an der [offiziellen Ergebnisliste der Seepark Open](https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-results) gut ablesen.
 
@@ -20,13 +20,13 @@ Auch in der Open-Division war das Syndikat vertreten: Matthias Rittershaus teilt
 
 Bei den **3. Bonnsai Open** am 19. April war der Weg für uns nicht weit. In Bonn gingen Syndikatsspieler*innen in mehreren Divisionen an den Start.
 
-Max Greive kam in der Open-Division mit vier unter Par auf Platz sieben. Erik Steup benötigte für seine zweite Runde sechs Würfe weniger als für die erste und teilte sich am Ende mit genau der Platzvorgabe den zwölften Platz. Nils Rohde und Dustin Hagemeier beendeten das Turnier beide mit einem über Par auf dem geteilten 14. Platz.
+Max Greive kam in der Open-Division mit vier unter Par auf Platz sieben. Erik Steup benötigte für seine zweite Runde sechs Würfe weniger als für die erste und teilte sich am Ende mit Even Par den zwölften Platz. Nils Rohde und Dustin Hagemeier beendeten das Turnier beide mit einem über Par auf dem geteilten 14. Platz.
 
 In der Damen-Division wurde Sarah mit drei Würfen Rückstand auf Simone Bentlage Zweite; Kerstin erreichte Platz vier. In der Master-60-Division verbesserte sich Guido Albrecht in Runde zwei um fünf Würfe und belegte den fünften Platz. Die vollständigen [Bonnsai-Ergebnisse](https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-results) zeigen, wie unterschiedlich die beiden Runden für die Teilnehmenden verliefen.
 
 ## Zusammen aufs Podium in Lünen
 
-Ende September zog es uns wieder in den Seepark. Die Disc Golf Lakers Lünen feierten ihr 15-jähriges Bestehen mit einem dreitägigen Turnierwochenende. Zum Auftakt am 25. September stand ein Teamwettbewerb im Best-Shot-Doubles auf dem Programm: Beide Teammitglieder werfen, danach spielen beide von der besser gelegenen Scheibe weiter.
+Ende September zog es uns wieder in den Seepark. Die Disc Golf Lakers Lünen feierten ihr 15-jähriges Bestehen mit einem dreitägigen Turnierwochenende. Zum Auftakt am 25. September stand ein Best-Shot-Doubles auf dem Programm.
 
 Im Mixed-Doubles erreichten Sarah Ziegler und Dustin Hagemeier mit vier unter Par den zweiten Platz. Kerstin und Raphael Esterle folgten auf Platz drei. Damit standen gleich zwei Syndikat-Teams auf dem Podium. Der [Ergebnisbericht der Lakers](https://lakersluenen.de/2026/09/27/15-jahre-lakers-luenen-drei-tage-disc-golf-im-seepark/) hält außerdem fest, dass Sarah sich im anschließenden Einzelturnier den dritten Platz der Damen-Division mit Simone Bentlage teilte.
 
@@ -54,8 +54,6 @@ Philipp Böttcher erreichte in der Open-Division Platz 15, Raphael Esterle Platz
 
 ## Die größten Zuwächse im D-Rating
 
-Das [D-Rating](https://www.discgolf.de/d-rating/) macht Turnierleistungen über verschiedene Kurse und Veranstaltungen hinweg vergleichbar. Die Zahl verändert sich mit den gewerteten Ergebnissen: Ein höherer Wert steht für eine stärkere eingestufte Leistung.
-
 Für aktuelle Syndikatsmitglieder mit mindestens zwei erfassten Werten im Jahr 2026 vergleichen wir den ersten und den letzten Jahreswert. Die fünf größten Zuwächse (auf eine Nachkommastelle gerundet):
 
 | Platz | Spieler*in                                                         | Erster Wert 2026 | Letzter Wert 2026 | Zuwachs |
@@ -66,7 +64,7 @@ Für aktuelle Syndikatsmitglieder mit mindestens zwei erfassten Werten im Jahr 2
 | 4     | [Sarah Ziegler](https://rating.discgolf.de/detail.php?gtn=4670)    | 820,9 (25.01.)   | 857,7 (29.11.)    | +36,8   |
 | 5     | [Guido Albrecht](https://rating.discgolf.de/detail.php?gtn=2662)   | 807,1 (25.01.)   | 837,8 (18.10.)    | +30,7   |
 
-Danke an alle Spieler*innen, die 2026 für das Syndikat unterwegs waren, und an die veranstaltenden Vereine und Helfenden, die diese Turniere möglich gemacht haben. Wir freuen uns auf neue gemeinsame Runden und Begegnungen im kommenden Jahr – auf der Scheibenstraße und unterwegs! Wer Discgolf in Köln kennenlernen möchte, findet auf unserer [Eventseite](/events/) Informationen zur Weekly. Neue Spieler*innen sind willkommen.
+Danke an alle Spieler*innen, die 2026 für das Syndikat unterwegs waren, und an die veranstaltenden Vereine und Helfenden, die diese Turniere möglich gemacht haben. Wir freuen uns auf neue gemeinsame Runden und Begegnungen im kommenden Jahr – auf der Scheibenstraße und unterwegs! Wer in Köln mit uns eine Runde spielen möchte, findet auf unserer [Eventseite](/events/) Informationen zur Weekly.
 
 <!--
 Recherche und offene Fragen:
