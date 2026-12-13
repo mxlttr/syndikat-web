@@ -46,6 +46,8 @@ Am 28. November stand das **22. Nikolausturnier** in Rüsselsheim auf dem Progra
 
 Philipp Böttcher erreichte in der Open-Division Platz 15, Raphael Esterle Platz 16. Andreas Hahn wurde in der Master-60-Division Fünfter und brauchte in seiner zweiten Runde sieben Würfe weniger als in der ersten. Die einzelnen Runden und Platzierungen stehen in der [offiziellen Ergebnisliste](https://turniere.discgolf.de/index.php?id=2579&p=events&sp=list-results).
 
+![Drei Spielerinnen mit ihren Discs und einem Pokal beim Nikolausturnier in Rüsselsheim](../../assets/images/posts/2026-nikolausturnier-damensiegerinnen.jpg)
+
 Danke an alle Spieler*innen, die 2026 für das Syndikat unterwegs waren, und an die veranstaltenden Vereine und Helfenden, die diese Turniere möglich gemacht haben. Wir freuen uns auf neue gemeinsame Runden und Begegnungen im kommenden Jahr – auf der Scheibenstraße und unterwegs!
 
 <!--
