@@ -40,6 +40,8 @@ In der zweiten Runde machte kräftiger Regen die Sache noch etwas anspruchsvolle
 
 Die Weekly brachte über den Sommer an 29 Dienstagen insgesamt 42 verschiedene Spieler*innen zusammen. Das Herbstfest war ein schöner Anlass, auf diese gemeinsamen Abende zu schauen – auch wenn die Turniersaison danach weiterging.
 
+Mitte November führte die Saison auch nach Hemer. Ein Syndikatsspieler rückte kurzfristig ins Starterfeld nach; Raphi teilte am Turniertag mehrere Podiumsfotos, und aus dem Verein kamen Glückwünsche an die Platzierten.
+
 ## Zum Jahresende nach Rüsselsheim
 
 Am 28. November stand das **22. Nikolausturnier** in Rüsselsheim auf dem Programm. In der Damen-Division gewann Sarah mit 142 Würfen und einem Wurf Vorsprung auf Simone Bentlage. Kerstin belegte Platz drei und verbesserte sich dabei von 77 auf 75 Würfe.
