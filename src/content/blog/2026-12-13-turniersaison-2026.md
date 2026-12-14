@@ -20,7 +20,7 @@ Auch in der Open-Division war das Syndikat vertreten: Matthias teilte sich mit z
 
 Bei den **3. Bonnsai Open** am 19. April war der Weg für uns nicht weit. In Bonn gingen Syndikatsspieler*innen in mehreren Divisionen an den Start.
 
-Max kam in der Open-Division mit vier unter Par auf Platz sieben. Erik benötigte für seine zweite Runde sechs Würfe weniger als für die erste und teilte sich am Ende mit Even Par den zwölften Platz. Nils und Dustin beendeten das Turnier beide mit einem über Par auf dem geteilten 14. Platz.
+Max kam in der Open-Division mit vier unter Par auf Platz sieben. Erik benötigte für seine zweite Runde sechs Würfe weniger als für die erste und teilte sich am Ende mit Even Par den zwölften Platz. Nils R. und Dustin beendeten das Turnier beide mit einem über Par auf dem geteilten 14. Platz.
 
 In der Damen-Division wurde Sarah mit drei Würfen Rückstand auf Simone Bentlage Zweite; Kerstin erreichte Platz vier. In der Master-60-Division verbesserte sich Guido in Runde zwei um fünf Würfe und belegte den fünften Platz. Die vollständigen [Bonnsai-Ergebnisse](https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-results) zeigen, wie unterschiedlich die beiden Runden für die Teilnehmenden verliefen.
 
@@ -42,7 +42,7 @@ Im Mixed-Doubles erreichten Sarah und Dustin mit vier unter Par den zweiten Plat
 
 Am 17. Oktober feierten wir zu Hause den Abschluss der Sommersaison unserer **Syndication Weekly**, der wöchentlichen Liga an der Scheibenstraße. 19 Spieler*innen nahmen am Herbstfest teil und spielten zwei Runden auf einem eigens zusammengestellten Layout mit 13 Bahnen, darunter vier neuen. So gab es auch auf unserem vertrauten Kurs neue Linien zu entdecken.
 
-In der zweiten Runde machte kräftiger Regen die Sache noch etwas anspruchsvoller. Nils Teckenberg gewann die offene Wertung (MPO) mit fünf unter Par; Erik und Elmar Bode teilten sich mit drei unter Par Platz zwei. Sarah entschied die Frauenwertung (FPO) mit einem über Par für sich. Mehr zum Tag, zur Liga-Ehrung und zum Mitbringbuffet steht in unserem [Herbstfest-Bericht](https://syndikat.golf/blog/herbstfest-an-der-scheibenstrasse/).
+In der zweiten Runde machte kräftiger Regen die Sache noch etwas anspruchsvoller. Nils T. gewann die offene Wertung (MPO) mit fünf unter Par; Erik und Elmar Bode teilten sich mit drei unter Par Platz zwei. Sarah entschied die Frauenwertung (FPO) mit einem über Par für sich. Mehr zum Tag, zur Liga-Ehrung und zum Mitbringbuffet steht in unserem [Herbstfest-Bericht](https://syndikat.golf/blog/herbstfest-an-der-scheibenstrasse/).
 
 Die Weekly brachte über den Sommer an 29 Dienstagen insgesamt 42 verschiedene Spieler*innen zusammen. Das Herbstfest war ein schöner Anlass, auf diese gemeinsamen Abende zu schauen – auch wenn die Turniersaison danach weiterging.
 
