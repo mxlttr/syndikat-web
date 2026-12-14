@@ -5610,7 +5610,6 @@ table.on-tour td:nth-child(3) {
   font-weight: 700;
 }
 
-
 .section-project-proposal {
   padding: 72px 0 128px;
 }
@@ -5850,6 +5849,23 @@ table.on-tour td:nth-child(3) {
 }
 
 @media only screen and (max-width: 576px) {
+  .project-proposal__cta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-proposal__cta-form {
+    padding: 14px;
+  }
+
+  .project-proposal__cta-form .form__group--captcha {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  .project-proposal__cta-form .form__group--captcha > div {
+    margin-inline: auto;
+  }
+
   .project-proposal__intro-title {
     font-size: 32px;
   }
