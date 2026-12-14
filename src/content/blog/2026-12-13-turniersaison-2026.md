@@ -26,7 +26,7 @@ In der Damen-Division wurde Sarah mit drei Würfen Rückstand auf Simone Bentlag
 
 ## Trier und Wesel: Ulrike auf dem Podium
 
-Bei den **5. Trierer Disc Golf Open** am 12. September verbesserte Ulrike Bachinger ihren Score über drei Runden von 67 auf 65 und 63 Würfe. Die [Ergebnisliste](https://turniere.discgolf.de/index.php?id=2551&p=events&sp=list-results) führt sie in der Damen-Master-50-Wertung auf Platz eins, schlaggleich mit Marion Ochmann. Andreas Hahn wurde in der Master-60-Division Zweiter; Andreas Bachinger belegte bei den Master 50 den sechsten Platz.
+Bei den **5. Trierer Disc Golf Open** am 12. September verbesserte Ulrike Bachinger ihren Score über drei Runden von 67 auf 65 und 63 Würfe. Die [Ergebnisliste](https://turniere.discgolf.de/index.php?id=2551&p=events&sp=list-results) führt sie in der Damen-Master-50-Wertung auf Platz eins. Sie und Marion Ochmann auf Platz zwei benötigten jeweils 195 Würfe. Andreas Hahn wurde in der Master-60-Division Zweiter; Andreas Bachinger belegte bei den Master 50 den sechsten Platz.
 
 Drei Wochen später ging es für Ulrike zu den **12. Wesel Open**. Dort erreichte sie in der Damen-Master-50-Wertung [Platz zwei](https://turniere.discgolf.de/index.php?id=2655&p=events&sp=list-results), einen Wurf vor Nicole Habbel. Guido Albrecht kam bei den Master 60 auf Platz fünf und Andreas Hahn auf Platz acht.
 
