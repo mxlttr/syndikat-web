@@ -5713,6 +5713,7 @@ table.on-tour td:nth-child(3) {
 
 .project-proposal__stack {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 44px;
 }
 
