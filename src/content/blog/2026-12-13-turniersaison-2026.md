@@ -24,6 +24,12 @@ Max Greive kam in der Open-Division mit vier unter Par auf Platz sieben. Erik St
 
 In der Damen-Division wurde Sarah mit drei Würfen Rückstand auf Simone Bentlage Zweite; Kerstin erreichte Platz vier. In der Master-60-Division verbesserte sich Guido Albrecht in Runde zwei um fünf Würfe und belegte den fünften Platz. Die vollständigen [Bonnsai-Ergebnisse](https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-results) zeigen, wie unterschiedlich die beiden Runden für die Teilnehmenden verliefen.
 
+## Trier und Wesel: Ulrike auf dem Podium
+
+Bei den **5. Trierer Disc Golf Open** am 12. September verbesserte Ulrike Bachinger ihren Score über drei Runden von 67 auf 65 und 63 Würfe. Die [Ergebnisliste](https://turniere.discgolf.de/index.php?id=2551&p=events&sp=list-results) führt sie in der Damen-Master-50-Wertung auf Platz eins, schlaggleich mit Marion Ochmann. Andreas Hahn wurde in der Master-60-Division Zweiter; Andreas Bachinger belegte bei den Master 50 den sechsten Platz.
+
+Drei Wochen später ging es für Ulrike zu den **12. Wesel Open**. Dort erreichte sie in der Damen-Master-50-Wertung [Platz zwei](https://turniere.discgolf.de/index.php?id=2655&p=events&sp=list-results), einen Wurf vor Nicole Habbel. Guido Albrecht kam bei den Master 60 auf Platz fünf und Andreas Hahn auf Platz acht.
+
 ## Lakers-Jubiläum: Zusammen aufs Podium in Lünen
 
 Ende September zog es uns wieder in den Seepark. Die Disc Golf Lakers Lünen feierten ihr 15-jähriges Bestehen mit einem dreitägigen Turnierwochenende. Zum Auftakt am 25. September stand ein Best-Shot-Doubles auf dem Programm.
