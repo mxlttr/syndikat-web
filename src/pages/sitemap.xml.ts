@@ -28,7 +28,7 @@ export async function GET() {
       .replace(/\.(?:astro|md|mdx)$/, "")
       .replace(/__$/, "");
 
-    if (route.includes("[") || route === "404" || route === "success") continue;
+    if (route.includes("[") || route === "404" || route === "success" || route === "disc-golf-anlage-koeln") continue;
     if (route === "index") route = "";
     urls.set(route ? `/${route}/` : "/", undefined);
   }
