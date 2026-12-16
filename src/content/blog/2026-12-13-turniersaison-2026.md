@@ -13,7 +13,7 @@ Für uns beim Disc Golf Syndikat Köln kamen 2026 laut [D-Rating](/ratings/) 126
 
 ## Zweimal 63 bei den Seepark Open in Lünen
 
-Am 22. März waren wir zu elft bei den **2. Seepark Open**. Julia Krippendorf legte bei den Damen eine 61 vor, Sarah eine 63. Nach der Pause spielte Sarah einfach noch mal eine 63. Julia Krippendorf brauchte diesmal 66 Würfe. Macht [126 zu 127 für Sarah](https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-results).
+Am 22. März waren wir zu elft bei den **2. Seepark Open**. Julia Krippendorf (Disc Golf Friends Dortmund) legte bei den Damen eine 61 vor, Sarah eine 63. Nach der Pause spielte Sarah einfach noch mal eine 63. Julia Krippendorf brauchte diesmal 66 Würfe. Macht [126 zu 127 für Sarah](https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-results).
 
 In der Open lag Matthias zur Pause drei Würfe hinter Erik, am Ende einen vor ihm. Matthias teilte sich Platz 20, Erik wurde 23. Ein bisschen eng war’s im Seepark schon.
 
@@ -23,7 +23,7 @@ Am 19. April hatten wir es nicht weit. 14 von uns spielten die [3. Bonnsai Open]
 
 Erik, Max und Alexander spielten nach der Pause je eine 54. Für Erik waren das sechs Würfe weniger als vormittags und damit Even Par fürs Turnier.
 
-Sarah und Simone Bentlage gingen mit je 66 Würfen in die Pause. Mit einer 62 gewann Simone Bentlage die Damenwertung vor Sarah.
+Sarah und Simone Bentlage (Disc Golf Friends Dortmund) gingen mit je 66 Würfen in die Pause. Mit einer 62 gewann Simone Bentlage die Damenwertung vor Sarah.
 
 ## Yannik hebt sich die beste Runde für Sonntag auf
 
@@ -33,7 +33,7 @@ In der letzten Runde brauchte er dann **58 Würfe**. Drei unter Par und zehn Wü
 
 ## Drei Runden in Trier und zweimal 195
 
-Vier Würfe lag Ulrike bei den **5. Trierer Disc Golf Open** am 12. September nach der ersten Runde hinter Marion Ochmann. Nach der zweiten waren es noch drei. Auf den letzten 13 Bahnen spielte Ulrike ihre beste Runde des Tages und holte genau diese drei Würfe auf.
+Vier Würfe lag Ulrike bei den **5. Trierer Disc Golf Open** am 12. September nach der ersten Runde hinter Marion Ochmann (DJK Wiking Köln). Nach der zweiten waren es noch drei. Auf den letzten 13 Bahnen spielte Ulrike ihre beste Runde des Tages und holte genau diese drei Würfe auf.
 
 Mit 67, 65 und 63 kam sie auf 195 Würfe. Marion Ochmann mit 63, 66 und 66 auch. In der [WM50-Wertung von Trier](https://turniere.discgolf.de/index.php?id=2551&p=events&sp=list-results) steht Ulrike auf Platz eins, Marion Ochmann auf Platz zwei. Mit Andreas H. hatten wir auch in der M60 einen Zweiten auf dem Podium.
 
@@ -45,15 +45,15 @@ Am Wochenende folgten drei Einzelrunden. Und wer teilte sich am Sonntag [Platz d
 
 ## Von Wesel zurück an die Scheibenstraße
 
-Am 4. Oktober drehte Ulrike bei den [12. Wesel Open](https://turniere.discgolf.de/index.php?id=2655&p=events&sp=list-results) wieder einen Rückstand. Nach Runde eins lag sie einen Wurf hinter Nicole Habbel. Am Ende lag sie einen vorn und wurde Zweite in der WM50.
+Am 4. Oktober drehte Ulrike bei den [12. Wesel Open](https://turniere.discgolf.de/index.php?id=2655&p=events&sp=list-results) wieder einen Rückstand. Nach Runde eins lag sie einen Wurf hinter Nicole Habbel (TV Deilinghofen 1885). Am Ende lag sie einen vorn und wurde Zweite in der WM50.
 
 Zwei Wochen später feierten wir in Köln-Weidenpesch den Abschluss der **Sommersaison unserer Syndication Weekly**. An 29 Dienstagen hatten 42 verschiedene Spieler*innen mitgespielt. Und wer die Scheibenstraße inzwischen auswendig kannte, bekam beim [Herbstfest am 17. Oktober](/blog/herbstfest-an-der-scheibenstrasse/) vier neue Bahnen serviert. Zur zweiten Runde gab’s dann noch ordentlich Regen dazu.
 
-Nils T. gewann die MPO mit −5 vor Erik und Elmar Bode mit je −3. In der FPO holte sich Sarah mit +1 den Sieg.
+Nils T. gewann die MPO mit −5 vor Erik und Elmar Bode (Kettenjeklüngel Disc Golf Köln) mit je −3. In der FPO holte sich Sarah mit +1 den Sieg.
 
 ## Westfalen-Tour in Hemer mit vier Podiumsplätzen
 
-Bei der [Westfalen-Tour im November](https://turniere.discgolf.de/index.php?id=2709&p=events&sp=list-results) standen Erik und Thomas Meynen in Hemer nach einer Runde in der WT-C beide bei 34. Thomas Meynen legte eine 32 nach, Erik eine 30. Damit ging der Sieg an Erik! Sarah teilte sich mit Markus Schwetlick Platz drei.
+Bei der [Westfalen-Tour im November](https://turniere.discgolf.de/index.php?id=2709&p=events&sp=list-results) standen Erik und Thomas Meynen (Allgäu Hyzerz) in Hemer nach einer Runde in der WT-C beide bei 34. Thomas Meynen legte eine 32 nach, Erik eine 30. Damit ging der Sieg an Erik! Sarah teilte sich mit Markus Schwetlick Platz drei.
 
 Max wurde Dritter in der WT-A. In der WT-B spielten Philipp und Yannik zum Auftakt beide eine 35. Ein Wurf trennte die beiden am Ende auf Platz drei und vier.
 
