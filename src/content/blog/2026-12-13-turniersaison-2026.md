@@ -8,7 +8,7 @@ excerpt: "Zwei Siege mit einem Wurf Vorsprung, vier Birdies am Stück im Mixed u
 
 Ein Wurf Vorsprung reichte Sarah in Lünen und in Rüsselsheim zum Sieg. Im März lag sie zur Pause zwei Würfe zurück. Im November lag sie fünf vorn und gab davon noch vier ab.
 
-Dazwischen liegt ein ziemlich volles Turnierjahr für uns beim Disc Golf Syndikat Köln. Allein in den [D-Rating-Historien unserer Spieler*innen](/ratings/) kommen wir auf 126 Starts bei 31 Turnieren. Und ausgerechnet der Tag, an dem wir in drei Divisionen auf dem Podium standen, fehlt in dieser Rechnung.
+Für uns beim Disc Golf Syndikat Köln kamen 2026 laut [D-Rating](/ratings/) 126 Starts bei 31 Turnieren zusammen. Die Westfalen-Tour in Hemer, bei der wir in drei Divisionen auf dem Podium standen, ist in diesen Zahlen noch gar nicht enthalten.
 
 ## Zweimal 63 bei den Seepark Open in Lünen
 
@@ -70,6 +70,8 @@ Und diesmal stand Kerstin als Dritte mit auf dem Podium!
 
 Den größten Sprung machte Ulrike mit gut 64 Punkten vor Andreas H. mit knapp 57. Für unsere Top fünf vergleichen wir den ersten und letzten [Ratingwert](/ratings/) 2026 aller Mitglieder mit mindestens zwei Einträgen.
 
+<div class="table-container" role="region" aria-label="Die fünf größten Zuwächse im D-Rating 2026" tabindex="0" style="white-space: nowrap">
+
 | Platz | Spieler*in                                                   | Erster Wert 2026 | Letzter Wert 2026 | Zuwachs |
 | ----- | ------------------------------------------------------------ | ---------------- | ----------------- | ------- |
 | 1     | [Ulrike](https://rating.discgolf.de/detail.php?gtn=3323)     | 563,0 (15.03.)   | 627,3 (18.10.)    | +64,3   |
@@ -77,6 +79,8 @@ Den größten Sprung machte Ulrike mit gut 64 Punkten vor Andreas H. mit knapp 5
 | 3     | [Dustin](https://rating.discgolf.de/detail.php?gtn=4704)     | 871,2 (25.01.)   | 914,6 (15.11.)    | +43,4   |
 | 4     | [Sarah](https://rating.discgolf.de/detail.php?gtn=4670)      | 820,9 (25.01.)   | 857,7 (29.11.)    | +36,8   |
 | 5     | [Guido](https://rating.discgolf.de/detail.php?gtn=2662)      | 807,1 (25.01.)   | 837,8 (18.10.)    | +30,7   |
+
+</div>
 
 Danke an unsere Spieler*innen und an alle, die Kurse vorbereitet, Flights zusammengestellt und Turniere ausgerichtet haben. Wir freuen uns aufs Wiedersehen 2027! Wenn ihr vorher in Köln seid, kommt gern zu unserer [Weekly](/events/) vorbei.
 
