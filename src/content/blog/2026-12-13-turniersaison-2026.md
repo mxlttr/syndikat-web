@@ -1,68 +1,74 @@
 ---
-title: "Disc Golf Syndikat Köln: Turniersaison 2026"
+title: "Ein Wurf Unterschied – die Turniersaison 2026 des Disc Golf Syndikats Köln"
 image: /src/assets/images/posts/syndikat-sharing-image.jpg
 tags: turniere
-description: "Disc-Golf-Turniere 2026: Ergebnisse und Geschichten des Syndikats Köln aus Lünen, Bonn und Rüsselsheim sowie unser Herbstfest."
-excerpt: "Siege, Doubles und D-Rating: Unser Rückblick auf Disc-Golf-Turniere 2026 in Lünen, Bonn und Rüsselsheim und das Herbstfest in Köln."
+description: "Zwei knappe Siege für Sarah, Ulrikes Aufholjagd in Trier und vier Podiumsplätze in Hemer. Unser Rückblick auf die Disc-Golf-Saison 2026 aus Köln."
+excerpt: "Zwei Siege mit einem Wurf Vorsprung, vier Birdies am Stück im Mixed und eine Aufholjagd über 39 Bahnen in Trier."
 ---
 
-Von Lünen über Bonn bis Rüsselsheim: 2026 waren Spieler*innen des Disc Golf Syndikats Köln bei Turnieren in verschiedenen Städten unterwegs. Dabei gab es knappe Entscheidungen, gemeinsame Erfolge im Team und einige Runden, auf die wir gern zurückblicken.
+Ein Wurf Vorsprung reichte Sarah in Lünen und in Rüsselsheim zum Sieg. Im März lag sie zur Pause zwei Würfe zurück. Im November lag sie fünf vorn und gab davon noch vier ab.
 
-Auch zu Hause an der Scheibenstraße in Köln-Weidenpesch wurde gespielt: Unsere wöchentliche Liga und das Herbstfest gehören ebenso zu unserem Vereinsjahr. Hier erzählen wir von einer Auswahl der Stationen aus der Saison.
+Dazwischen liegt ein ziemlich volles Turnierjahr für uns beim Disc Golf Syndikat Köln. Allein in den [D-Rating-Historien unserer Spieler*innen](/ratings/) kommen wir auf 126 Starts bei 31 Turnieren. Und ausgerechnet der Tag, an dem wir in drei Divisionen auf dem Podium standen, fehlt in dieser Rechnung.
 
-## Seepark Open in Lünen: Ein knapper Sieg
+## Zweimal 63 bei den Seepark Open in Lünen
 
-Am 22. März ging es zu den **2. Seepark Open** nach Lünen. In der Damen-Division spielte Sarah zwei Runden mit jeweils 63 Würfen. Mit insgesamt 126 Würfen und zwölf über Par gewann sie die Wertung – einen Wurf vor Julia Krippendorf. Kerstin verbesserte sich in ihrer zweiten Runde von 70 auf 66 Würfe und belegte den vierten Platz.
+Am 22. März waren wir zu elft bei den **2. Seepark Open**. Julia Krippendorf legte bei den Damen eine 61 vor, Sarah eine 63. Nach der Pause spielte Sarah einfach noch mal eine 63. Julia Krippendorf brauchte diesmal 66 Würfe. Macht [126 zu 127 für Sarah](https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-results).
 
-Auch in der Open-Division war das Syndikat vertreten: Matthias teilte sich mit zwei unter Par den 20. Platz, Erik folgte mit einem unter Par auf Platz 23. Matthias brauchte in Runde zwei vier Würfe weniger als in der ersten. Wie eng es im Feld zuging, lässt sich an der [offiziellen Ergebnisliste der Seepark Open](https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-results) gut ablesen.
+In der Open lag Matthias zur Pause drei Würfe hinter Erik, am Ende einen vor ihm. Matthias teilte sich Platz 20, Erik wurde 23. Ein bisschen eng war’s im Seepark schon.
 
-## Bonnsai Open: Viele Kölner Scheiben in Bonn
+## Platz sieben, acht und neun bei den Bonnsai Open
 
-Bei den **3. Bonnsai Open** am 19. April war der Weg für uns nicht weit. In Bonn gingen Syndikatsspieler*innen in mehreren Divisionen an den Start.
+Am 19. April hatten wir es nicht weit. 14 von uns spielten die [3. Bonnsai Open](https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-results). In der Open landeten gleich drei Kölner direkt hintereinander. Max wurde mit 110 Würfen Siebter, Christoph mit 111 Achter und Alexander mit 112 geteilter Neunter.
 
-Max kam in der Open-Division mit vier unter Par auf Platz sieben. Erik benötigte für seine zweite Runde sechs Würfe weniger als für die erste und teilte sich am Ende mit Even Par den zwölften Platz. Nils R. und Dustin beendeten das Turnier beide mit einem über Par auf dem geteilten 14. Platz.
+Erik, Max und Alexander spielten nach der Pause je eine 54. Für Erik waren das sechs Würfe weniger als vormittags und damit Even Par fürs Turnier.
 
-In der Damen-Division wurde Sarah mit drei Würfen Rückstand auf Simone Bentlage Zweite; Kerstin erreichte Platz vier. In der Master-60-Division verbesserte sich Guido in Runde zwei um fünf Würfe und belegte den fünften Platz. Die vollständigen [Bonnsai-Ergebnisse](https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-results) zeigen, wie unterschiedlich die beiden Runden für die Teilnehmenden verliefen.
+Sarah und Simone Bentlage gingen mit je 66 Würfen in die Pause. Mit einer 62 gewann Simone Bentlage die Damenwertung vor Sarah.
 
-## Trier und Wesel: Ulrike auf dem Podium
+## Yannik hebt sich die beste Runde für Sonntag auf
 
-Bei den **5. Trierer Disc Golf Open** am 12. September verbesserte Ulrike ihren Score über drei Runden von 67 auf 65 und 63 Würfe. Die [Ergebnisliste](https://turniere.discgolf.de/index.php?id=2551&p=events&sp=list-results) führt sie in der Damen-Master-50-Wertung auf Platz eins. Sie und Marion Ochmann auf Platz zwei benötigten jeweils 195 Würfe. Andreas H. wurde in der Master-60-Division Zweiter; Andreas B. belegte bei den Master 50 den sechsten Platz.
+Zwei Tage, zwei Turniere, vier Runden bei den Herbstein-Open am 27. und 28. Juni. Yannik spielte [am Samstag eine 61 und eine 64](https://turniere.discgolf.de/index.php?id=2566&p=events&sp=list-results). Am Sonntagmorgen kam eine 68 dazu. Bis dahin ging’s mit der Zahl der Würfe also konsequent in die falsche Richtung.
 
-Drei Wochen später ging es für Ulrike zu den **12. Wesel Open**. Dort erreichte sie in der Damen-Master-50-Wertung [Platz zwei](https://turniere.discgolf.de/index.php?id=2655&p=events&sp=list-results), einen Wurf vor Nicole Habbel. Guido kam bei den Master 60 auf Platz fünf und Andreas H. auf Platz acht.
+In der letzten Runde brauchte er dann **58 Würfe**. Drei unter Par und zehn Würfe weniger als am Vormittag. Wer nur auf die Gesamtscores schaut, verpasst das Beste an dem Wochenende. [125 am Samstag, 126 am Sonntag](https://turniere.discgolf.de/index.php?id=2568&p=events&sp=list-results).
 
-## Lakers-Jubiläum: Zusammen aufs Podium in Lünen
+## Drei Runden in Trier und zweimal 195
 
-Ende September zog es uns wieder in den Seepark. Die Disc Golf Lakers Lünen feierten ihr 15-jähriges Bestehen mit einem dreitägigen Turnierwochenende. Zum Auftakt am 25. September stand ein Best-Shot-Doubles auf dem Programm.
+Vier Würfe lag Ulrike bei den **5. Trierer Disc Golf Open** am 12. September nach der ersten Runde hinter Marion Ochmann. Nach der zweiten waren es noch drei. Auf den letzten 13 Bahnen spielte Ulrike ihre beste Runde des Tages und holte genau diese drei Würfe auf.
 
-Im Mixed-Doubles erreichten Sarah und Dustin mit vier unter Par den zweiten Platz. Kerstin und Raphael folgten auf Platz drei. Damit standen gleich zwei Syndikat-Teams auf dem Podium. Der [Ergebnisbericht der Lakers](https://lakersluenen.de/2026/09/27/15-jahre-lakers-luenen-drei-tage-disc-golf-im-seepark/) hält außerdem fest, dass Sarah sich im anschließenden Einzelturnier den dritten Platz der Damen-Division mit Simone Bentlage teilte.
+Mit 67, 65 und 63 kam sie auf 195 Würfe. Marion Ochmann mit 63, 66 und 66 auch. In der [WM50-Wertung von Trier](https://turniere.discgolf.de/index.php?id=2551&p=events&sp=list-results) steht Ulrike auf Platz eins, Marion Ochmann auf Platz zwei. Mit Andreas H. hatten wir auch in der M60 einen Zweiten auf dem Podium.
 
-<!-- Bildplatzhalter: Syndikat-Teams beim Doubles in Lünen – geeignetes Foto auswählen und Nutzungsrechte prüfen. -->
+## Vier von uns auf dem Mixed-Podium in Lünen
 
-## Herbstfest an der Scheibenstraße
+Zum 15. Geburtstag der Disc Golf Lakers ging’s Ende September wieder in den Seepark. Beim Best-Shot-Doubles am Freitag spielten Sarah und Dustin auf den Bahnen 13 bis 16 vier Birdies in Folge. Mit −4 fehlte ihnen [ein Wurf auf den Sieg](https://discgolfmetrix.com/?ID=3755913&u=scorecard_scroll). Direkt dahinter auf Platz drei landeten Kerstin und Raphael.
 
-Am 17. Oktober feierten wir zu Hause den Abschluss der Sommersaison unserer **Syndication Weekly**, der wöchentlichen Liga an der Scheibenstraße. 19 Spieler*innen nahmen am Herbstfest teil und spielten zwei Runden auf einem eigens zusammengestellten Layout mit 13 Bahnen, darunter vier neuen. So gab es auch auf unserem vertrauten Kurs neue Linien zu entdecken.
+Am Wochenende folgten drei Einzelrunden. Und wer teilte sich am Sonntag [Platz drei bei den Damen](https://lakersluenen.de/2026/09/27/15-jahre-lakers-luenen-drei-tage-disc-golf-im-seepark/)? Sarah und Simone Bentlage.
 
-In der zweiten Runde machte kräftiger Regen die Sache noch etwas anspruchsvoller. Nils T. gewann die offene Wertung (MPO) mit fünf unter Par; Erik und Elmar Bode teilten sich mit drei unter Par Platz zwei. Sarah entschied die Frauenwertung (FPO) mit einem über Par für sich. Mehr zum Tag, zur Liga-Ehrung und zum Mitbringbuffet steht in unserem [Herbstfest-Bericht](https://syndikat.golf/blog/herbstfest-an-der-scheibenstrasse/).
+## Von Wesel zurück an die Scheibenstraße
 
-Die Weekly brachte über den Sommer an 29 Dienstagen insgesamt 42 verschiedene Spieler*innen zusammen. Das Herbstfest war ein schöner Anlass, auf diese gemeinsamen Abende zu schauen – auch wenn die Turniersaison danach weiterging.
+Am 4. Oktober drehte Ulrike bei den [12. Wesel Open](https://turniere.discgolf.de/index.php?id=2655&p=events&sp=list-results) wieder einen Rückstand. Nach Runde eins lag sie einen Wurf hinter Nicole Habbel. Am Ende lag sie einen vorn und wurde Zweite in der WM50.
 
-## Turniertag in Hemer
+Zwei Wochen später feierten wir in Köln-Weidenpesch den Abschluss der **Sommersaison unserer Syndication Weekly**. An 29 Dienstagen hatten 42 verschiedene Spieler*innen mitgespielt. Und wer die Scheibenstraße inzwischen auswendig kannte, bekam beim [Herbstfest am 17. Oktober](/blog/herbstfest-an-der-scheibenstrasse/) vier neue Bahnen serviert. Zur zweiten Runde gab’s dann noch ordentlich Regen dazu.
 
-Mitte November führte die Saison auch nach Hemer. Ein Syndikatsspieler rückte kurzfristig ins Starterfeld nach. Raphael teilte Fotos von den Siegerehrungen; aus dem Verein kamen Glückwünsche an die Platzierten.
+Nils T. gewann die MPO mit −5 vor Erik und Elmar Bode mit je −3. In der FPO holte sich Sarah mit +1 den Sieg.
 
-![Spieler*innen mit Urkunden auf drei Podien beim Turnier in Hemer](../../assets/images/posts/hemer-podium-collage.jpg)
+## Westfalen-Tour in Hemer mit vier Podiumsplätzen
 
-## Nikolausturnier in Rüsselsheim
+Bei der [Westfalen-Tour im November](https://turniere.discgolf.de/index.php?id=2709&p=events&sp=list-results) standen Erik und Thomas Meynen in Hemer nach einer Runde in der WT-C beide bei 34. Thomas Meynen legte eine 32 nach, Erik eine 30. Damit ging der Sieg an Erik! Sarah teilte sich mit Markus Schwetlick Platz drei.
 
-Am 28. November stand das **22. Nikolausturnier** in Rüsselsheim auf dem Programm. In der Damen-Division gewann Sarah mit 142 Würfen und einem Wurf Vorsprung auf Simone Bentlage. Kerstin belegte Platz drei und verbesserte sich dabei von 77 auf 75 Würfe.
+Max wurde Dritter in der WT-A. In der WT-B spielten Philipp und Yannik zum Auftakt beide eine 35. Ein Wurf trennte die beiden am Ende auf Platz drei und vier.
 
-Philipp erreichte in der Open-Division Platz 15, Raphael Platz 16. Andreas H. wurde in der Master-60-Division Fünfter und brauchte in seiner zweiten Runde sieben Würfe weniger als in der ersten. Die einzelnen Runden und Platzierungen stehen in der [offiziellen Ergebnisliste](https://turniere.discgolf.de/index.php?id=2579&p=events&sp=list-results).
+![Drei Siegerehrungen bei der Westfalen-Tour in Hemer](../../assets/images/posts/hemer-podium-collage.jpg)
 
-![Drei Spielerinnen mit ihren Discs und einem Pokal beim Nikolausturnier in Rüsselsheim](../../assets/images/posts/2026-nikolausturnier-damensiegerinnen.jpg)
+## Noch ein Wurf in Rüsselsheim
 
-## Die größten Zuwächse im D-Rating
+Beim [22. Nikolausturnier am 28. November](https://turniere.discgolf.de/index.php?id=2579&p=events&sp=list-results) spielte Sarah die erste Runde mit 69 Würfen, Simone Bentlage mit 74. Nach der Pause war es Simone Bentlage, die eine 69 ins Ziel brachte. Sarah brauchte 73. Nach 42 Bahnen stand es 142 zu 143. Derselbe Vorsprung wie acht Monate zuvor im Seepark.
 
-Für aktuelle Syndikatsmitglieder mit mindestens zwei erfassten Werten im Jahr 2026 vergleichen wir den ersten und den letzten Jahreswert. Die fünf größten Zuwächse (auf eine Nachkommastelle gerundet):
+Und diesmal stand Kerstin als Dritte mit auf dem Podium!
+
+![Die drei Erstplatzierten der Damenwertung beim Nikolausturnier in Rüsselsheim](../../assets/images/posts/2026-nikolausturnier-damensiegerinnen.jpg)
+
+## Wer hat im D-Rating am meisten zugelegt?
+
+Den größten Sprung machte Ulrike mit gut 64 Punkten vor Andreas H. mit knapp 57. Für unsere Top fünf vergleichen wir den ersten und letzten [Ratingwert](/ratings/) 2026 aller Mitglieder mit mindestens zwei Einträgen.
 
 | Platz | Spieler*in                                                   | Erster Wert 2026 | Letzter Wert 2026 | Zuwachs |
 | ----- | ------------------------------------------------------------ | ---------------- | ----------------- | ------- |
@@ -72,15 +78,12 @@ Für aktuelle Syndikatsmitglieder mit mindestens zwei erfassten Werten im Jahr 2
 | 4     | [Sarah](https://rating.discgolf.de/detail.php?gtn=4670)      | 820,9 (25.01.)   | 857,7 (29.11.)    | +36,8   |
 | 5     | [Guido](https://rating.discgolf.de/detail.php?gtn=2662)      | 807,1 (25.01.)   | 837,8 (18.10.)    | +30,7   |
 
-Danke an alle Spieler*innen, die 2026 für das Syndikat unterwegs waren, und an die veranstaltenden Vereine und Helfenden, die diese Turniere möglich gemacht haben. Wir freuen uns auf neue gemeinsame Runden und Begegnungen im kommenden Jahr – auf der Scheibenstraße und unterwegs! Wer in Köln mit uns eine Runde spielen möchte, findet auf unserer [Eventseite](/events/) Informationen zur Weekly.
+Danke an unsere Spieler*innen und an alle, die Kurse vorbereitet, Flights zusammengestellt und Turniere ausgerichtet haben. Wir freuen uns aufs Wiedersehen 2027! Wenn ihr vorher in Köln seid, kommt gern zu unserer [Weekly](/events/) vorbei.
 
 <!--
-Recherche und offene Fragen:
-- Seepark Open: https://turniere.discgolf.de/index.php?id=2399&p=events&sp=view und https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-players
-- Bonnsai Open: https://turniere.discgolf.de/index.php?id=2546&p=events&sp=view und https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-players
-- Doubles: https://discgolfmetrix.com/?ID=3755913&u=scorecard_scroll
-- Nikolausturnier: https://turniere.discgolf.de/index.php?id=2579&p=events&sp=view
-- Spielerhistorie: https://www.pdga.com/player/240096
-- HAWKS Wintertime Open Vol. 4 am 23. Januar 2027: Eine Teilnahme von Syndikatsspieler*innen war bei der Recherche nicht zuverlässig bestätigt.
-- Auswahl ohne Anspruch auf Vollständigkeit; Titelbild und ein mögliches Doubles-Foto vor Veröffentlichung prüfen.
+Redaktion, Stand 16.12.2026
+- Auswertung der 20 Profile aus https://api.syndikat.golf/ratings?page=1&pageSize=50&club=Syndikat über /players/{gtNumber}. 19 mit Starts, 126 Einträge bei 31 Turnier-IDs. Hemer, Doubles und Herbstfest separat.
+- Vereinsangaben und Ausschreibungen: https://turniere.discgolf.de/index.php?id=2399&p=events&sp=list-players und https://turniere.discgolf.de/index.php?id=2546&p=events&sp=list-players
+- Format Rüsselsheim: https://turniere.discgolf.de/index.php?id=2579&p=events&sp=view
+- Offen bleiben die Entscheidung bei gleichem Score in Trier und die Teilnahme in AquAhaus 2027. Titelbild vor Veröffentlichung prüfen.
 -->
