@@ -2,6 +2,7 @@
 title: "Ein Wurf Unterschied – die Turniersaison 2026 des Disc Golf Syndikats Köln"
 image: /src/assets/images/posts/syndikat-sharing-image.jpg
 tags: turniere
+author: max
 description: "Zwei knappe Siege für Sarah, Ulrikes Aufholjagd in Trier und vier Podiumsplätze in Hemer. Unser Rückblick auf die Disc-Golf-Saison 2026 aus Köln."
 excerpt: "Zwei Siege mit einem Wurf Vorsprung, vier Birdies am Stück im Mixed und eine Aufholjagd über 39 Bahnen in Trier."
 ---
